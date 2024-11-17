@@ -1,4 +1,5 @@
 - mysql as default inline db engine 
+- Contributed by MapR
 
 ## Beeline
 [Hive CLI 和 Beeline的区别](https://blog.csdn.net/u013230189/article/details/108159520)
