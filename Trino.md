@@ -9,3 +9,7 @@ Trino reuses all of these components (storage, metastore, data organization spec
 [Getting start (Github)](https://github.com/bitsondatadev/trino-getting-started)
 # vendor
 - [Starburst](https://www.starburst.io/)
+
+Clarification: [PrestoDB vs PrestoSQL vs Trino](https://www.starburst.io/blog/prestodb-vs-prestosql/)
+- Presto=PrestoDB
+- Trino=PrestoSQL
