@@ -1,4 +1,4 @@
-[The genesis of Trino, formerly known as PrestoSQL, came about due to these slow Hive query conditions at Facebook back in 2012.](https://trino.io/blog/2020/10/20/intro-to-hive-connector.html)
+
 
 Trino reuses all of these components (storage, metastore, data organization specification) in Hive architecture except for the runtime.
 
@@ -10,6 +10,9 @@ Trino reuses all of these components (storage, metastore, data organization spec
 # vendor
 - [Starburst](https://www.starburst.io/)
 
+# History
 Clarification: [PrestoDB vs PrestoSQL vs Trino](https://www.starburst.io/blog/prestodb-vs-prestosql/)
 - Presto=PrestoDB
 - Trino=PrestoSQL
+
+[The genesis of Trino, formerly known as PrestoSQL, came about due to these slow Hive query conditions at Facebook back in 2012.](https://trino.io/blog/2020/10/20/intro-to-hive-connector.html)
