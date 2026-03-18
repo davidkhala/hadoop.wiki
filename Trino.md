@@ -13,8 +13,15 @@ Trino reuses all of these components (storage, metastore, data organization spec
   - IBM Data Fabric (lakehouse) query layer, connectors are named as *Presto (Java)*
 
 # History
-Clarification: [PrestoDB vs PrestoSQL vs Trino](https://www.starburst.io/blog/prestodb-vs-prestosql/)
+What is the difference between Trino, Presto and PrestoDB?
+> You may have heard references to Trino, Presto, PrestoDB, all of which originated from the same project. Presto was the initial project from Facebook, which was open-sourced in 2013. PrestoSQL became a community-based open-source project in 2018 and was rebranded to Trino in 2020. ---- IBM
+- [The genesis of Trino, formerly known as PrestoSQL, came about due to these slow Hive query conditions at Facebook back in 2012.](https://trino.io/blog/2020/10/20/intro-to-hive-connector.html)
+
+[PrestoDB vs PrestoSQL vs Trino](https://www.starburst.io/blog/prestodb-vs-prestosql/)
 - Presto=PrestoDB
 - Trino=PrestoSQL
 
-[The genesis of Trino, formerly known as PrestoSQL, came about due to these slow Hive query conditions at Facebook back in 2012.](https://trino.io/blog/2020/10/20/intro-to-hive-connector.html)
+
+
+
+
