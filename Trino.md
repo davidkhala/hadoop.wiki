@@ -9,6 +9,8 @@ Trino reuses all of these components (storage, metastore, data organization spec
 [Getting start (Github)](https://github.com/bitsondatadev/trino-getting-started)
 # vendor
 - [Starburst](https://www.starburst.io/)
+- IBM Cloud
+  - IBM Data Fabric (lakehouse) query layer, connectors are conceptually derived from PrestoSQL
 
 # History
 Clarification: [PrestoDB vs PrestoSQL vs Trino](https://www.starburst.io/blog/prestodb-vs-prestosql/)
