@@ -16,5 +16,4 @@ Hadoop MapReduce: **Deprecated**
 - Use a more recent execution engine like Spark/Trino instead. 
 - Its associated technologies like Yarn goes deprecated as well.
 
-Hadoop Distributed File System: **Deprecated**
-- It is typically preferred to use object storage to separate your storage and compute costs.
+[HDFS](HDFS): **Deprecated**
